@@ -12,17 +12,17 @@
 
 ### About Me
 
-- Full Stack Developer at **United Nexa Tech**, with nearly two years of professional experience
-- B.Tech in **AI & Data Science** from Kamaraj College of Engineering and Technology (CGPA: 8.20)
-- Building production apps with **React.js, TypeScript, Spring Boot, Express.js & MongoDB**
-- Deploying to **Google Cloud Run, AWS and Cloudflare**; freelance products running in production
+- I build **web, mobile and desktop apps** for retail, logistics and education. I work across the full stack at **United Nexa Tech**.
+- My freelance projects include a **GST billing app** that works offline and an **e-commerce platform** for Jeeva Agencies.
+- I build APIs with **Node.js, NestJS and Spring Boot**, work with **PostgreSQL and MongoDB**, and deploy to **Google Cloud Run and Cloudflare**.
+- I hold a **B.Tech in Artificial Intelligence and Data Science** from Kamaraj College of Engineering and Technology.
 
 ---
 
 ### Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,java,python,angular,nextjs,tailwind,vite,spring,nodejs,express,mongodb,mysql,aws,docker,git,github,postman,electron&perline=10" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,java,python,angular,tailwind,vite,spring,nodejs,express,nestjs,postgres,mongodb,mysql,aws,docker,git,github,electron&perline=10" />
 </p>
 
 ---
@@ -31,44 +31,72 @@
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### [Crackers E-Commerce & Billing Platform](https://jeevaagencies.com)
-White-label e-commerce and billing platform, live in production for Jeeva Agencies. Express + TypeScript REST API with 28 modules, Razorpay/UPI payments, Google OAuth and GST invoices.
+#### [Jeeva Agencies · E-commerce & Billing](https://jeevaagencies.com/)
 
-**Tech:** React 19, TypeScript, Express.js, MongoDB, Razorpay, Google Cloud Run, Cloudflare
+Customers can place orders and pay online. I built a 28-module REST API that supports inventory tracking, order management and GST invoicing.
 
-[Live Site](https://jeevaagencies.com)
+**Tech** · React, TypeScript, Express, MongoDB, Razorpay
+
+[Live Site](https://jeevaagencies.com/)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 #### [OMR Sheet Scanner](https://github.com/akashffjdn/omr-sheet)
-Desktop application for scanning and processing OMR answer sheets with automated grading.
 
-**Tech:** Electron, TypeScript, Vite, Tailwind CSS
+Teachers can import a batch of answer sheets, check detected marks and review scores. Desktop builds are available for Windows, macOS and Linux.
+
+**Tech** · Electron, React, TypeScript, Vite
 
 [Repository](https://github.com/akashffjdn/omr-sheet) | [Download v1.0.0](https://github.com/akashffjdn/omr-sheet/releases/tag/v1.0.0)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-#### [Logistics Management](https://github.com/akashffjdn/logistics)
-Full-stack logistics tracking platform with real-time data management.
+#### [Shop Billing App](https://akash-r.pages.dev/#projects)
 
-**Tech:** React.js, Vite, Tailwind CSS, Express.js, Node.js
+Shopkeepers can issue GST invoices, record partial payments and track dues. One codebase powers the web, Android and Windows apps, with offline billing on Android and Windows.
+
+**Tech** · React, TypeScript, IndexedDB, Capacitor, Tauri
+
+[Project Details](https://akash-r.pages.dev/#projects)
+
+</td>
+<td width="50%" valign="top">
+
+#### [KadanBook · கடன் புத்தகம்](https://github.com/akashffjdn/Kadanbook)
+
+A Tamil and English credit ledger for shopkeepers. The mobile prototype uses sample data to show how shopkeepers can track purchases, payments and balances.
+
+**Tech** · React Native, Expo, TypeScript, Zustand, i18next
+
+[Repository](https://github.com/akashffjdn/Kadanbook)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [Logistics Dashboard](https://github.com/akashffjdn/logistics)
+
+Dispatchers can track shipments and view vehicles on an interactive map. Drivers have a separate dashboard for their assigned routes.
+
+**Tech** · React, TypeScript, Leaflet, Tailwind CSS
 
 [Repository](https://github.com/akashffjdn/logistics)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 #### [Portfolio Website](https://akash-r.pages.dev/)
-Personal developer portfolio with Framer Motion animations and a contact form API on Cloudflare Pages Functions + D1.
 
-**Tech:** React, TypeScript, Vite, Tailwind CSS, Framer Motion, Cloudflare Pages
+My portfolio brings together project details, work experience and live projects. A Cloudflare Pages Function handles enquiries from the contact form.
+
+**Tech** · React, TypeScript, Framer Motion, Cloudflare D1
 
 [Live Site](https://akash-r.pages.dev/)
 
@@ -93,7 +121,9 @@ Personal developer portfolio with Framer Motion animations and a contact form AP
 
 ### Certifications
 
-- **Google** — Introduction to Generative AI | Prompt Engineering (Level 3 GenAI)
+- **Google** — Introduction to Generative AI and Prompt Engineering (Level 3 GenAI)
+- **NPTEL** — Python for Data Science
+- **Wipro TalentNext** — Java Full Stack
 - **Infosys** — Java Programming Fundamentals
 - **Red Hat** — System Administration I (RH124)
 - **Cisco** — AICTE Virtual Internship Program
